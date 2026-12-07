@@ -1,0 +1,209 @@
+/* Selection highlight */
+.vc-msgtools-selected.vc-msgtools-hl-background,
+.vc-msgtools-selected.vc-msgtools-hl-both {
+    background-color: color-mix(in srgb, var(--brand-500, #5865f2) 12%, transparent) !important;
+}
+
+.vc-msgtools-selected.vc-msgtools-hl-bar,
+.vc-msgtools-selected.vc-msgtools-hl-both {
+    box-shadow: inset 2px 0 0 var(--brand-500, #5865f2);
+}
+
+/* Toolbar */
+.vc-msgtools-toolbar {
+    position: fixed;
+    transform: translateX(-50%);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    max-width: calc(100vw - 24px);
+    padding: 4px 6px;
+    overflow-x: auto;
+    white-space: nowrap;
+    border: 1px solid var(--border-subtle, var(--background-modifier-accent, rgb(128 128 128 / 20%)));
+    border-radius: 8px;
+    background: var(--background-surface-high, var(--background-floating, var(--background-secondary)));
+    box-shadow: var(--elevation-high, 0 4px 12px rgb(0 0 0 / 24%));
+    color: var(--text-default, var(--text-normal));
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.vc-msgtools-count {
+    padding: 0 8px;
+    font-weight: 600;
+}
+
+.vc-msgtools-sep {
+    width: 1px;
+    height: 16px;
+    margin: 0 4px;
+    background: var(--border-subtle, rgb(128 128 128 / 30%));
+}
+
+.vc-msgtools-btn {
+    padding: 4px 8px;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.vc-msgtools-btn:hover:not(:disabled) {
+    background: var(--background-modifier-hover, rgb(128 128 128 / 16%));
+}
+
+.vc-msgtools-btn:focus-visible {
+    outline: 2px solid var(--focus-primary, var(--brand-500, #5865f2));
+    outline-offset: -2px;
+}
+
+.vc-msgtools-btn:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.vc-msgtools-danger {
+    color: var(--status-danger, #f23f43);
+}
+
+/* Modals */
+.vc-msgtools-picker {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-bottom: 16px;
+}
+
+.vc-msgtools-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    max-height: 320px;
+    overflow-y: auto;
+}
+
+.vc-msgtools-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 6px 8px;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: var(--text-default, var(--text-normal));
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.vc-msgtools-row:hover,
+.vc-msgtools-row:focus-visible {
+    background: var(--background-modifier-hover, rgb(128 128 128 / 16%));
+}
+
+.vc-msgtools-muted {
+    color: var(--text-muted, var(--text-secondary));
+    font-size: 12px;
+}
+
+.vc-msgtools-modal-note {
+    margin-top: 8px;
+}
+
+.vc-msgtools-emoji-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
+    gap: 2px;
+    max-height: 320px;
+    overflow-y: auto;
+}
+
+.vc-msgtools-emoji {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 36px;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.vc-msgtools-emoji:hover,
+.vc-msgtools-emoji:focus-visible {
+    background: var(--background-modifier-hover, rgb(128 128 128 / 16%));
+}
+
+/* Queue */
+.vc-msgtools-queue-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.vc-msgtools-queue-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 8px;
+    border-radius: 4px;
+}
+
+.vc-msgtools-queue-row[data-status="failed"] {
+    background: color-mix(in srgb, var(--status-danger, #f23f43) 10%, transparent);
+}
+
+.vc-msgtools-queue-main {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.vc-msgtools-queue-preview {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.vc-msgtools-queue-button {
+    position: relative;
+    display: inline-flex;
+}
+
+.vc-msgtools-badge {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    min-width: 14px;
+    padding: 0 3px;
+    border-radius: 7px;
+    background: var(--brand-500, #5865f2);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 14px;
+    text-align: center;
+}
+
+/* Media size */
+.vc-msgtools-sizes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 12px;
+    margin: 2px 0;
+    color: var(--text-muted, var(--text-secondary));
+    font-size: 12px;
+    line-height: 16px;
+}
+
+.vc-msgtools-size {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
